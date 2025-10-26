@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>About - MiSitio</title>
+    <link rel="stylesheet" href="estilos.css">
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</head>
+<body>
+    <div class="page-container">
+        <!-- Navbar -->
+        <nav class="navbar">
+            <div class="nav-left">
+                <a href="index.html" class="nav-logo">MiSitio</a>
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="about.html" class="nav-link active">About</a>
+            </div>
+            <div class="nav-right">
+                <span id="userName" class="user-name"></span>
+                <button id="loginBtn" class="icon-btn" title="Login">👤</button>
+            </div>
+        </nav>
+
+        <!-- Main content -->
+        <main class="content">
+            <h1>Sobre Nosotros</h1>
+            <p>Somos un equipo dedicado a crear soluciones web modernas y funcionales.</p>
+            <p>Este proyecto muestra cómo integrar login con modal y alertas bonitas usando SweetAlert2.</p>
+        </main>
+
+        <!-- Modal de Login -->
+        <div id="loginModal" class="modal">
+            <div class="modal-content">
+                <span class="close" id="closeModal">&times;</span>
+                <h2>Iniciar Sesión</h2>
+                <form id="formLogin">
+                    <input type="text" id="login" placeholder="Usuario" required>
+                    <input type="password" id="password" placeholder="Contraseña" required>
+                    <button type="submit">Ingresar</button>
+                </form>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="footer-content">
+                 Jessica Yasmin Trinidad Delgado
+            </div>
+        </footer>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
